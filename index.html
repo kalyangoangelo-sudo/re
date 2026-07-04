@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, intial-scale=1.0" />
+    <title> CIBUS REGINEA </title>
+    <style>
+     *{
+        box-sizing:border-box;
+        font-family: serif;
+     }
+     body{
+        background: #f6f3ef;
+        color: #2e2e2e;
+     }
+     .container{
+        width: 80%;
+        max-width: 1200px;
+        margin: auto;
+     }
+     .btn {
+        padding: 12px 12px;
+        border-radius: 30px;
+        cursor: pointer;
+     }
+     .primary{
+        background: #d28a5c;
+        color: #fff;
+     }
+     .secondary{
+        background: #e7c3a5;
+     }
+     .ghost {
+        background: #ddd;
+     }
+     .header {
+        background: #fff;
+        padding: 20px 0;
+     }
+     .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+     }
+     nav a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: #333;
+     }
+     .hero {
+        background: #eee;
+        padding: 60px 0;
+     }
+     .hero-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+     }
+     .hero img {
+        width: 100%;
+        border-radius: 20px;
+     }
+     .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+     }
+     .grid-4 {
+        display: grid;
+        grid-template-columns: repeat(2, 2fr);
+        gap: 20px;
+     }
+     .card, .collection-card, .product-card {
+        background: #fff; padding: 30px; border-radius: 20px; text-align: center;
+     }
+     .contact {
+        padding: 80px 0;
+        background: #f1ece6;
+     }
+     .contact-inner {
+        max-width: 1100px; margin: auto; background: #ffffff; border-radius: 28px;
+        padding: 50px; display: grid; grid-template-columns: 1.2fr 1fr;gap: 20px;
+        align-items: center;
+     }
+     .contact-text h2{
+        font-size: 2.2rem; margin-bottom: 15px; color: #2e2e2e;
+     }
+     .contact-text p {
+        font-size: 1.05rem; line-height: 1.7; color: #5a5a5a; max-width: 420px;
+     }
+     .contact-action {
+        display: flex; gap: 15px; flex-wrap: wrap;
+     }
+     .footer {
+        background: #2f241c; color: #e6e1dc; padding: 70px 0 40px; display: grid; 
+        grid-template-columns: repeat(2 1fr); gap: 20px;
+     }
+     .location{
+        padding: 80px 0; background: #f6f3ef;
+     }
+     .location-inner {
+        max-width: 1100px; margin: auto; background: #ffffff; border-radius: 26px; padding: 60px;
+        display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center;
+     }
+     .video {
+        padding: 80px 0; background: #f6f3ef;
+     }
+     .video-inner {
+        max-width: 1100px; margin: auto; background: #ffffff; border-radius: 28px;
+        overflow: hidden; box-shadow: 0 28px 55px rgba(0,0,0,0.06);
+     }
+     .social {
+        padding: 80px 0; background: #f6f3ef;
+     }
+     .social-inner {
+        max-width: 1100px; margin: auto; background: #ffffff; border-radius: 26px; padding: 60px;
+        display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; box-shadow: 0 28px 55px rgba(0,0,0,0.06);
+     }
+     .social-links {
+        display: flex; flex-direction: column;
+     }
+     .social-link {
+        display: inline-block; padding: 14px 26px; border-radius: 30px; background: #f1ece6; color: #2e2e2e;
+        font-size: 0.95rem; width: fit-content; transition: background 0.25s ease, transform 0.25s ease;
+     }
+     .social-link:hover {
+        background: #e7c3a5; transform: translateY(-2px);
+     }
+     .social-text h2 {
+        font-size: 2rem; margin-bottom: 14px; color: #2e2e2e;
+     }
+     .social-text p {
+        font-size: 1.05rem; line-height: 1.7; color: #5a5a5a; max-width: 420px;
+     }
+
+    </style>
+    </head>
+    <body>
+     <headr class="header">
+        <div class="container nav">
+            <div class="logo"><b>CIBUS REGINEA</b></div>
+            <nav>
+                <a href="#hero">Home</a>
+                <a href="#featured">Collections</a>
+                <a href="#location">About</a>
+                <a href="#">Blog</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="btn primary">
+               <a href="#video">Get Inspired</a></button>
+        </div>
+     </headr>
+     <main>
+        <!-- HERO -->
+      <section class="hero" id="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <b><h1>CIBUS REGINAE</h1></b>
+                <h1>Every day living Elevated</h1>
+                <p> Stylish Home goods for elevation</p>
+                <button class="btn secondary">
+                   <a href="#featured"> Explore More</a></button>
+            </div>
+            <div class="hero-image">
+                <img src="glass bottel.jpg" alt="Glass bottel">
+            </div>
+        </div>
+      </section>
+      <!-- CARTEGORY CARDS -->
+       <section class="categories" id="categories">
+        <div class="container grid-2">
+            <div class="card">
+            <h3>Modern Home goods</h3>
+            <p>Clean, minimal designs</p>
+            <button class="btn ghost"> 
+               <a href="https://wa.me/256792914593"> Shop Now </a> </button> 
+        </div>
+        <div class="card">
+            <h3>ACCENTS</h3>
+            <p>Details that matter</p>
+            <button class="btn ghost">
+               <a href="https://wa.me/256792914593"> Shop Now </a> </button>
+        </div>
+        </div>
+      </section>
+      <!-- FEATURED COLLECTIONS-->
+      <section class="featured" id="featured">
+        <div class="container">
+            <h2>Featured Collections</h2>
+            <div class="grird-4">
+               <div class="collection-card">BEER GLASSES
+                <img src="Beer glasses & bottel.jpg" alt="beer glasses" width="350">
+               </div>
+               <div class="collection-card">GLASSES
+                <img src="curved glasses..jpg" alt="Glasses" width="350">
+               </div> 
+               <div class="collection-card">VACCUM FLASKS.
+                <img src="Vaccum Flask..jpg" alt="Vaccum Flask" width="350">
+               </div>
+               <div class="collection-card">Cocktail Mixer
+                <img src="cocktail mixer 2.jpg" alt="Cocktail Mixer" width="350">
+               </div>
+            </div>
+        </div>
+      </section>
+      <!-- VIDEO -->
+      <section class="video" id="video">
+        <h2>SHOW CASE</h2>
+        <div class="video-inner">
+            <video
+            class="video-media" src="showcase-muted.mp4" type="video/mp4"
+            autoplay  muted  loop  playsinline
+            > browser does not support video.</video>
+        </div>
+      </section>
+      <!-- Contact -->
+      <section class="contact" id="contact">
+        <div class="contact-inner">
+            <div class="contact-text">
+                <span>NEED HELP?</span>
+                <h2>Contact Us</h2>
+                <p>
+                    Reach us instantly.
+                </p>
+            </div>
+            <div class="contact-actions">
+               <a href="https://wa.me/256792914593"
+                  target="_blank"
+                  class="contact-card Whatsapp">
+                <h3>Whatsapp</h3>
+                <p>Chat with us instantly</p>
+                </a>
+
+                <a href="tel:+256742777770"
+                   class="contact-card call">
+                <h3>Call Us</h3>
+                <p>Direct phone support</p>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- LOCATION -->
+     <section class="location" id="location">
+        <div class="location-inner">
+               <div class="location-info">
+                 <span> VISIT US</span>
+                 <h2>OUR LOCATION</h2>
+
+                 <p class="address"><pre>
+                    CIBUS REGINAE
+                    Ntinda-Kiwatule Road
+                    Next ti independent Hospital
+                    Kampala, Uganda.
+
+                 </pre> </p>
+                 <p class="hours"><pre>
+                   opening Hours:
+                   Mon-Sun.  8:00AM - 8:00 PM
+                 </pre></p>
+                 <div class="location-actions">
+                    <a href="https://www.google.com/maps?q=Ntinda+kiwatule+road+independent+Hospital"
+                       target="_blank"
+                       class="location-btn"
+                    > Open in Google Maps</a>
+
+                    <a href="tel:+256792914593"
+                       class="Location-btn outline"
+                    >Call Store</a>
+                </div>
+            </div>
+        </div>
+
+     </section>
+     <!-- SOCIAL LINKS -->
+     <section class="social" id="social">
+        <div class="social-inner">
+            <div class="social-text">
+                <h2>Connect with Us</h2>
+                <p>Follow our journey and moments across our social platforms.</p>
+            </div>
+            <div class="social-links">
+                <p><a href="" class="social-link">Instagram</a></p>
+                <p><a href="https://www.tiktok.com/t/ZTkd897N4h/" class="social-link">Tiktok</a></p>
+                <p><a href="https://m.facebook.com/story.php?story_fbid=pfbid02ATG12x8cuGAjY6r3J4PaRDejGGcEbPypdufBHeTgssZAuencdVU8uc7b5tSFz7J9l&id=61585237130227" 
+                    class="social-link">Facebook</a></p>
+            </div>
+        </div>
+
+     </section>
+
+     </main>
+     <!-- Footer -->
+     <footer class="footer" id="footer">
+        <div>
+        &copy; Cibusreginae
+        </div>
+        <div> 
+            <pre>
+             Ntinda- Kiwatule Rd.
+             Next to independent Hospital.
+            </pre>
+            </div>
+
+     </footer>
+
+    </body>
+
+
+</html>
